@@ -1,0 +1,12 @@
+flowchart LR
+    A["Raw CSV columns"] --> B["Canonical schema"]
+    B --> C["Cleaned DataFrame"]
+    C --> D["Engineered features"]
+    D --> E["Orders DataFrame"]
+    D --> F["Delivery DataFrame"]
+    E --> G["Spending and restaurant analytics"]
+    F --> H["Platform and delivery analytics"]
+    E --> I["Insights"]
+    F --> I
+    I --> J["Reports"]
+
