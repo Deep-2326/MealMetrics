@@ -1,0 +1,81 @@
+Date,Restaurant,Items,Amount,Category,Time_of_Day,Delivery_Charge,Tip,Payment_Method
+2025-02-03,Punjab Kitchen,Shahi Paneer with Naan,310,North Indian,Night,60,15,Card on Delivery
+2025-02-06,Momo Momo,Steamed Chicken Momos,310,Quick Bites,Afternoon,60,5,Saved Card
+2025-02-08,Andhra Ruchulu,Andhra Chicken Curry with Rice,310,South Indian,Evening,40,0,UPI
+2025-02-10,Andhra Ruchulu,Andhra Chicken Curry with Rice,310,South Indian,Morning,55,0,Saved Card
+2025-02-12,Burger Hub,Cheese Burger,310,Quick Bites,Afternoon,60,10,Card on Delivery
+2025-02-13,Amritsari Dhaba,Chole Bhature,310,North Indian,Afternoon,60,5,Saved Card
+2025-02-15,Kerala Flavors,Appam with Veg Stew,310,South Indian,Evening,65,0,UPI
+2025-02-15,Burger Hub,Cheese Burger,310,Quick Bites,Evening,40,5,UPI
+2025-02-16,Pizza Delight,Farmhouse Pizza,310,Quick Bites,Evening,40,0,UPI
+2025-02-16,Ghar Ka Zaika,Rajma Chawal,310,North Indian,Evening,65,0,Card on Delivery
+2025-02-19,Biryani House,Rogan Josh with Paratha,310,North Indian,Afternoon,55,10,UPI
+2025-02-19,Amritsari Dhaba,Chole Bhature,310,North Indian,Evening,45,15,Saved Card
+2025-02-22,Chettinad Express,Chettinad Chicken,310,South Indian,Night,70,15,UPI
+2025-02-28,Kerala Flavors,Appam with Veg Stew,310,South Indian,Evening,55,15,UPI
+2025-03-04,Biryani House,Rogan Josh with Paratha,310,North Indian,Evening,45,15,UPI
+2025-03-05,Andhra Ruchulu,Andhra Chicken Curry with Rice,310,South Indian,Evening,40,10,UPI
+2025-03-08,Momo Momo,Steamed Chicken Momos,310,Quick Bites,Evening,50,15,UPI
+2025-03-11,Amritsari Dhaba,Chole Bhature,310,North Indian,Night,55,10,UPI
+2025-03-14,Amritsari Dhaba,Chole Bhature,310,North Indian,Evening,50,5,UPI
+2025-03-17,Delhi Tadka,Dal Makhani with Jeera Rice,310,North Indian,Evening,45,0,UPI
+2025-03-17,Momo Momo,Steamed Chicken Momos,310,Quick Bites,Night,55,5,Saved Card
+2025-03-17,Biryani House,Rogan Josh with Paratha,310,North Indian,Afternoon,50,0,UPI
+2025-03-18,Pizza Delight,Farmhouse Pizza,310,Quick Bites,Morning,50,10,UPI
+2025-03-20,Andhra Ruchulu,Andhra Chicken Curry with Rice,310,South Indian,Afternoon,70,5,UPI
+2025-03-22,Punjab Kitchen,Shahi Paneer with Naan,310,North Indian,Evening,55,0,Card on Delivery
+2025-03-22,Andhra Ruchulu,Andhra Chicken Curry with Rice,310,South Indian,Night,50,0,Saved Card
+2025-03-23,Biryani House,Rogan Josh with Paratha,310,North Indian,Night,70,10,Card on Delivery
+2025-03-25,Udupi Palace,Masala Dosa,310,South Indian,Afternoon,70,0,UPI
+2025-03-27,Amritsari Dhaba,Chole Bhature,310,North Indian,Evening,55,5,Card on Delivery
+2025-03-28,Vidyarthi Bhavan,Set Dosa,310,South Indian,Evening,50,0,Card on Delivery
+2025-03-30,Burger Hub,Cheese Burger,310,Quick Bites,Evening,70,10,UPI
+2025-03-30,Pizza Delight,Farmhouse Pizza,310,Quick Bites,Evening,40,5,UPI
+2025-03-30,Momo Momo,Steamed Chicken Momos,310,Quick Bites,Night,55,0,Saved Card
+2025-03-31,Ghar Ka Zaika,Rajma Chawal,310,North Indian,Evening,40,5,UPI
+2025-04-01,Delhi Tadka,Dal Makhani with Jeera Rice,310,North Indian,Night,65,5,Saved Card
+2025-04-02,Vidyarthi Bhavan,Set Dosa,310,South Indian,Afternoon,60,0,UPI
+2025-04-03,Momo Momo,Steamed Chicken Momos,310,Quick Bites,Evening,40,15,UPI
+2025-04-04,Amritsari Dhaba,Chole Bhature,310,North Indian,Night,50,15,UPI
+2025-04-11,Punjab Kitchen,Shahi Paneer with Naan,310,North Indian,Night,45,10,Saved Card
+2025-04-12,Momo Momo,Steamed Chicken Momos,310,Quick Bites,Evening,65,15,UPI
+2025-04-15,Punjab Kitchen,Shahi Paneer with Naan,310,North Indian,Morning,40,5,UPI
+2025-04-20,Amritsari Dhaba,Chole Bhature,310,North Indian,Evening,70,15,UPI
+2025-04-22,Andhra Ruchulu,Andhra Chicken Curry with Rice,310,South Indian,Night,65,10,UPI
+2025-04-23,Delhi Tadka,Dal Makhani with Jeera Rice,310,North Indian,Afternoon,40,0,Saved Card
+2025-04-24,Punjab Kitchen,Shahi Paneer with Naan,310,North Indian,Morning,70,5,UPI
+2025-04-24,Burger Hub,Cheese Burger,310,Quick Bites,Evening,40,5,UPI
+2025-04-27,South Spice,Pongal with Chutney,310,South Indian,Night,45,15,UPI
+2025-04-28,Kerala Flavors,Appam with Veg Stew,310,South Indian,Afternoon,45,0,Card on Delivery
+2025-05-02,Kathi Junction,Chicken Kathi Roll,310,Quick Bites,Night,70,5,UPI
+2025-05-02,Pizza Delight,Farmhouse Pizza,310,Quick Bites,Evening,40,5,UPI
+2025-02-16 0:00:00,Amritsari Dhaba,Shahi Paneer with Naan,310,South Indian,Morning,60,10,UPI
+2025-04-11 0:00:00,Biryani House,Appam with Veg Stew,310,Quick Bites,Night,45,0,UPI
+2025-02-22 0:00:00,Punjab Kitchen,Rajma Chawal,310,North Indian,Evening,45,5,Saved Card
+2025-03-07 0:00:00,Andhra Ruchulu,Dal Makhani with Jeera Rice,310,North Indian,Evening,45,5,Card on Delivery
+2025-03-01 0:00:00,Pizza Delight,Farmhouse Pizza,310,South Indian,Afternoon,55,5,UPI
+2025-05-19 0:00:00,Momo Momo,Chole Bhature,310,South Indian,Afternoon,65,5,Card on Delivery
+2025-03-02 0:00:00,Punjab Kitchen,Andhra Chicken Curry with Rice,310,North Indian,Afternoon,40,15,Saved Card
+2025-04-22 0:00:00,Biryani House,Rogan Josh with Paratha,310,Quick Bites,Afternoon,60,10,Saved Card
+2025-02-20 0:00:00,Pizza Delight,Chole Bhature,310,Quick Bites,Night,45,10,UPI
+2025-03-04 0:00:00,Momo Momo,Chole Bhature,310,South Indian,Morning,55,15,Saved Card
+2025-04-24 0:00:00,Udupi Palace,Shahi Paneer with Naan,310,North Indian,Night,65,5,Saved Card
+2025-02-14 0:00:00,Burger Hub,Masala Dosa,310,Quick Bites,Afternoon,50,15,UPI
+2025-04-28 0:00:00,Momo Momo,Steamed Chicken Momos,310,Quick Bites,Evening,70,10,Card on Delivery
+2025-05-18 0:00:00,Momo Momo,Andhra Chicken Curry with Rice,310,Quick Bites,Afternoon,50,15,Card on Delivery
+2025-05-11 0:00:00,Delhi Tadka,Appam with Veg Stew,310,Quick Bites,Evening,45,0,Saved Card
+2025-04-17 0:00:00,Kerala Flavors,Masala Dosa,310,Quick Bites,Evening,60,15,Saved Card
+2025-03-29 0:00:00,Momo Momo,Cheese Burger,310,Quick Bites,Morning,60,10,UPI
+2025-04-04 0:00:00,Delhi Tadka,Dal Makhani with Jeera Rice,310,North Indian,Afternoon,65,0,UPI
+2025-06-04 0:00:00,Momo Momo,Farmhouse Pizza,310,South Indian,Night,65,5,Card on Delivery
+2025-05-12 0:00:00,Pizza Delight,Andhra Chicken Curry with Rice,310,North Indian,Morning,40,0,Saved Card
+2025-03-31 0:00:00,Amritsari Dhaba,Shahi Paneer with Naan,310,South Indian,Morning,70,5,UPI
+2025-05-30 0:00:00,Pizza Delight,Set Dosa,310,Quick Bites,Evening,70,15,Card on Delivery
+2025-06-12 0:00:00,Udupi Palace,Set Dosa,310,North Indian,Night,45,10,UPI
+2025-04-14 0:00:00,Pizza Delight,Farmhouse Pizza,310,South Indian,Afternoon,50,15,UPI
+2025-04-17 0:00:00,Andhra Ruchulu,Chole Bhature,310,South Indian,Morning,40,5,UPI
+2025-05-12 0:00:00,Punjab Kitchen,Rajma Chawal,310,North Indian,Night,60,10,Card on Delivery
+2025-06-02 0:00:00,Biryani House,Andhra Chicken Curry with Rice,310,South Indian,Night,40,0,Card on Delivery
+2025-05-11 0:00:00,Burger Hub,Shahi Paneer with Naan,310,South Indian,Night,50,15,Card on Delivery
+2025-06-22 0:00:00,Punjab Kitchen,Rogan Josh with Paratha,310,North Indian,Evening,60,15,UPI
+2025-05-13 0:00:00,Biryani House,Andhra Chicken Curry with Rice,310,Quick Bites,Afternoon,65,15,UPI
